@@ -1,0 +1,323 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --morado: #88719b;
+    --morado-oscuro: #665078;
+    --fondo: #f8f6fa;
+    --blanco: #ffffff;
+    --texto: #514b59;
+    --secundario: #91899a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: 'Poppins', sans-serif;
+}
+
+.encabezado {
+    background: #e9e0ef;
+    padding: 25px 0;
+    border-bottom: 1px solid #e1d5e9;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.marca > i {
+    font-size: 42px;
+    color: var(--morado);
+}
+
+.marca h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    color: var(--morado-oscuro);
+}
+
+.marca p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: var(--secundario);
+}
+
+.estado {
+    background: #dcefe3;
+    color: #548267;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.estado i {
+    font-size: 8px;
+    margin-right: 5px;
+}
+
+.tarjeta-resumen {
+    min-height: 125px;
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.tarjeta-resumen p {
+    font-size: 13px;
+    margin: 0 0 10px;
+    color: #777080;
+}
+
+.tarjeta-resumen h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.icono-resumen {
+    font-size: 38px;
+    opacity: 0.65;
+}
+
+.pastel-azul {
+    background: #e3ebf7;
+    color: #6683aa;
+}
+
+.pastel-verde {
+    background: #e0eee6;
+    color: #67927a;
+}
+
+.pastel-rosa {
+    background: #f5e4e8;
+    color: #b47b8c;
+}
+
+.panel {
+    background: var(--blanco);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px #00000008;
+    border: 1px solid #f0edf3;
+}
+
+.titulo-panel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.titulo-panel i {
+    color: var(--morado);
+    font-size: 22px;
+}
+
+.titulo-panel h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--morado-oscuro);
+}
+
+.descripcion {
+    color: var(--secundario);
+    font-size: 13px;
+}
+
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #716a7b;
+}
+
+.form-control,
+.form-select {
+    padding: 12px 14px;
+    border-radius: 9px;
+    border: 1px solid #e5deea;
+    background-color: #fcfbfd;
+    font-size: 13px;
+    color: var(--texto);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #ad95bf;
+    box-shadow: 0 0 0 3px #ad95bf25;
+}
+
+.btn {
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-registrar {
+    background: #e9dff1;
+    color: #705b83;
+}
+
+.btn-registrar:hover {
+    background: #ddcce9;
+    color: #5c466f;
+}
+
+.btn-atender {
+    background: #dcefe3;
+    color: #548267;
+}
+
+.btn-atender:hover {
+    background: #cce6d6;
+    color: #416e53;
+}
+
+.btn-buscar {
+    background: #e3ebf7;
+    color: #617da4;
+}
+
+.btn-buscar:hover {
+    background: #d5e1f2;
+    color: #4b668e;
+}
+
+.btn-filtrar {
+    background: #f6e7d9;
+    color: #a77c58;
+}
+
+.btn-filtrar:hover {
+    background: #f0dac6;
+    color: #8e6645;
+}
+
+.btn-todos {
+    background: #eee9f2;
+    color: #806b91;
+}
+
+.btn-todos:hover {
+    background: #e3dbea;
+    color: #69567a;
+}
+
+.mensaje {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.tabla-reservaciones {
+    font-size: 13px;
+}
+
+.tabla-reservaciones thead th {
+    background: #eee8f3;
+    color: #6e5c7f;
+    padding: 15px;
+    border: none;
+    white-space: nowrap;
+}
+
+.tabla-reservaciones tbody td {
+    padding: 15px;
+    color: #665f6e;
+    border-color: #f0edf3;
+}
+
+.tabla-reservaciones tbody tr:hover {
+    background: #faf7fc;
+}
+
+.prioridad {
+    background: #f7e2e6;
+    color: #ae6879;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.normal {
+    background: #e0eee6;
+    color: #548267;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.resultado-card {
+    background: #f6f1f9;
+    border: 1px solid #e9dfef;
+    padding: 16px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.comprobacion-item {
+    padding: 12px 15px;
+    background: #f8f6fa;
+    border-radius: 9px;
+    margin-bottom: 9px;
+    font-size: 13px;
+}
+
+footer {
+    background: #e9e0ef;
+    text-align: center;
+    padding: 25px;
+    color: #786888;
+}
+
+footer p {
+    margin: 0 0 5px;
+    font-weight: 600;
+}
+
+footer small {
+    font-size: 11px;
+}
+
+@media (max-width: 576px) {
+    .marca h1 {
+        font-size: 19px;
+    }
+
+    .marca > i {
+        font-size: 32px;
+    }
+
+    .estado {
+        margin-left: 45px;
+    }
+
+    .panel {
+        padding: 17px;
+    }
+
+    .titulo-panel h2 {
+        font-size: 16px;
+    }
+}
